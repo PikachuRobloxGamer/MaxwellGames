@@ -49,6 +49,15 @@
    "iframe": "https://codepen.io/Atharva_Dinesh7/embed/emZWzVo?default-tab=result"
   },
   {
+   "id": "gn-math-2",
+   "title": "GN-Math 2",
+   "category": "Game Sites",
+   "thumbnail": "images/gn-math.png",
+   "description": "Another GN-Math hub (official GitHub Pages mirror).",
+   "external": true,
+   "iframe": "https://gn-math.github.io"
+  },
+  {
    "id": "lumin",
    "title": "LuminSDK",
    "category": "Game Sites",
